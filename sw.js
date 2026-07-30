@@ -24,8 +24,7 @@
         bundle:  new URL('uv.bundle.js',  _base).href,
         config:  new URL('uv.config.js',  _base).href,
         sw:      new URL('sw.js',         _base).href,
-        theBadKeywords: ["pornhub","xvideos","xnxx","xhamster","redtube","youporn","tube8","spankbang","eporner","tnaflix","txxx","pornone","beeg","4tube","drtuber","brazzers","naughtyamerica","realitykings","bangbros","mofos","babes.com","onlyfans","fansly","chaturbate","livejasmin","myfreecams","cam4","stripchat","bongacams","streamate","jerkmate","camsoda","sexier","imlive","porn","xxx","hentai","nsfw","nude","nudes","naked","erotic","fetish","milf","camgirl","sexcam","liveshow","escort","callgirl"],
-    };
+};
 })();
 
 // === uv.sw.js ===
@@ -83,13 +82,11 @@
 const uv = new UVServiceWorker();
 
 // Minimal adult-only blocklist
-const blockedKeywords = __uv$config.theBadKeywords; // Add more domains if needed
+//const blockedKeywords = __uv$config.theBadKeywords; // Add more domains if needed
 
 // Utility: check if a URL/host should be blocked
 function isBlocked(host, fullUrl) {
-  return blockedKeywords.some(
-    (keyword) => host.includes(keyword) || fullUrl.includes(keyword)
-  );
+  return false;
 }
 
 async function handleRequest(event) {
